@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let name='thanmayee';
+    console.log(name.length);//to calculate length of string
+
+    console.log(name.toUpperCase());//convert to uppercase
+
+    console.log(name.toLowerCase());//convert to lowercase
+
+    //console.log(name.slice(0,5));//to get substring
+
+    console.log(name.replace('than','THAN'));//replace substring
+
+    let str='   Hello World   '
+    console.log(str);
+    console.log(str.trim());//remove the whitespace
+
+    let sentence='this is the js string methods';
+    console.log(sentence.includes('js'));
+    console.log(sentence.includes('a'));
+
+    let email='abc@gmail.com';
+    console.log(email.includes('@')); 
+
+    //charAt
+    let str2='javascript';
+    console.log(str2.charAt(2));
+
+    //split
+    let fruits='apple,orange,grape';
+    let result=fruits.split(',');//split string by comma
+    console.log(result);
+
+    //concate
+    let str4='hello';
+    let str5='world!';
+    let str6=str4.concat(" ",str5);
+    console.log(str6);
+
+    //template literals,it is not a string
+    let a="html";
+    console.log(`hello ${a}`);
+
+    
+
+
+    </script>
+</body>
+</html>

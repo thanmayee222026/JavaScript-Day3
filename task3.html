@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3</title>
+    <style>
+        .container{
+           display: flex;
+           flex-direction:column;
+           justify-content:center;
+           align-items:center;
+        }
+        .box{
+            background-color: rgb(245, 40, 139);
+            color:rgb(10, 49, 49);
+            padding: 20px;
+            text-align: center;
+            border:5px solid black;
+            margin: 10px;
+        }
+        @media only screen and (max-width:600px) {
+            .container{
+           display: flex;
+           flex-direction:row;
+           justify-content:center;
+           align-items: center;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <center>
+   <h2>Centered Layout with Direction Change</h2>
+   <br>
+   <br>
+   <div class="container">
+    <div class="box">BOX 1</div>
+    <div class="box">BOX 2</div>
+    <div class="box">BOX 3</div>
+    </center>
+</body>
+</html>
